@@ -244,10 +244,10 @@ Look: ground `#05060a`; the w ramp, cyan `#2bd9ff` → violet `#8d6bff` → pink
 fourth axis and nothing else; the warm lamp `#f0c489` marks only what a person can act on; Instrument Serif for
 titles, Manrope for text, JetBrains Mono for numbers.
 
-In voice: "A cube's four-dimensional cousin, turning through a direction we do not have. Free to explore, no account."
-Off voice: "🤯 The most mind-blowing, genuine 4D experience ever — you won't believe your eyes!"
-In voice: "Looking is free. Studio, $19 once, renders any view at 8K without the corner mark."
-Off voice: "Unlock PREMIUM now. Limited-time offer, only a few licences left!"
+- In voice: "A cube's four-dimensional cousin, turning through a direction we do not have. Free to explore, no account."
+- Off voice: "🤯 The most mind-blowing, genuine 4D experience ever — you won't believe your eyes!"
+- In voice: "Looking is free. Studio, $19 once, renders any view at 8K without the corner mark."
+- Off voice: "Unlock PREMIUM now. Limited-time offer, only a few licences left!"
 
 ## 7. Constraints
 
